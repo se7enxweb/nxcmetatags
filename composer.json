@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/nxcmetatags",
+    "description": "Adding metatags to specified classes",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/nxcmetatags",
+    "authors": [
+        {
+            "name": "nxc",
+            "homepage": "https://github.com/nxc",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/nxcmetatags/issues",
+        "source": "https://github.com/se7enxweb/nxcmetatags"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "nxcmetatags",
+        "exponential-extension-name": "nxcmetatags",
+        "ezpublish-legacy-extension-name": "nxcmetatags"
+    }
+}
